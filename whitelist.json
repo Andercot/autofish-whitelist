@@ -1,8 +1,9 @@
 {
-  "version": 6,
-  "issued": 1797705710363,
+  "version": 7,
+  "issued": 1797706184483,
   "nicks": [
-    "andercot"
+    "andercot",
+    "hikishima"
   ],
-  "sig": "/JeXrs7mE+rEUfEWR8P/1rXCSmQZ5hz4chjyH7cCN7TwQpbk5gKdrFCf5tzaodxXRR5oC27LtwbbzYKw+Z74DA\u003d\u003d"
+  "sig": "lCl9pnmqgZ7asyF4L5jlAAa5kTBujS1M2FPGZmQCOVu6wcjQnYBErOLUNzpH6Bm7xQAZnl0JoR42rm5mlO2rAQ\u003d\u003d"
 }
