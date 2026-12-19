@@ -1,8 +1,9 @@
 {
-  "version": 4,
-  "issued": 1797705375133,
+  "version": 5,
+  "issued": 1797705647798,
   "nicks": [
-    "andercot"
+    "andercot",
+    "sss"
   ],
-  "sig": "WRlj1xUWfPCp4v2oWD8mm91ekpw6pKLYDGMpD6GzBgAuiYWGSiwYFsDOM9hTDFt7TrUx3O2Uqbgc0hPws9nYBw\u003d\u003d"
+  "sig": "O13plcAXk/ZAhBdnI2sOX+3K4eakswqkeQSAChVDfp1ArU+YWBn/lddWJYA01epWDzBNX5+d2H6g5GXGfEnVBg\u003d\u003d"
 }
